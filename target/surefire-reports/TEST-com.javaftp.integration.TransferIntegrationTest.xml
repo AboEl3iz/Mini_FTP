@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.javaftp.integration.TransferIntegrationTest" time="3.531" tests="12" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/media/karim/New Volume2/go/DS_Project/target/test-classes:/media/karim/New Volume2/go/DS_Project/target/classes:/home/karim/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/home/karim/.m2/repository/ch/qos/logback/logback-classic/1.5.3/logback-classic-1.5.3.jar:/home/karim/.m2/repository/ch/qos/logback/logback-core/1.5.3/logback-core-1.5.3.jar:/home/karim/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/karim/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/karim/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/karim/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/karim/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/karim/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/karim/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/karim/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/home/karim/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/home/karim/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/home/karim/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.12/byte-buddy-agent-1.14.12.jar:/home/karim/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/karim/.m2/repository/org/mockito/mockito-junit-jupiter/5.11.0/mockito-junit-jupiter-5.11.0.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Africa/Cairo"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/media/karim/New Volume2/go/DS_Project/target/surefire/surefirebooter-20260430214258183_3.jar /media/karim/New Volume2/go/DS_Project/target/surefire 2026-04-30T21-42-57_795-jvmRun1 surefire-20260430214258183_1tmp surefire_0-20260430214258183_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/media/karim/New Volume2/go/DS_Project/target/test-classes:/media/karim/New Volume2/go/DS_Project/target/classes:/home/karim/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/home/karim/.m2/repository/ch/qos/logback/logback-classic/1.5.3/logback-classic-1.5.3.jar:/home/karim/.m2/repository/ch/qos/logback/logback-core/1.5.3/logback-core-1.5.3.jar:/home/karim/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/karim/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/karim/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/karim/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/karim/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/karim/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/karim/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/karim/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/home/karim/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/home/karim/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/home/karim/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.12/byte-buddy-agent-1.14.12.jar:/home/karim/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/karim/.m2/repository/org/mockito/mockito-junit-jupiter/5.11.0/mockito-junit-jupiter-5.11.0.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/karim"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/media/karim/New Volume2/go/DS_Project"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/media/karim/New Volume2/go/DS_Project/target/surefire/surefirebooter-20260430214258183_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.18+8-Ubuntu-124.04.1"/>
+    <property name="user.name" value="karim"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.17.0-22-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/karim/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="17.0.18"/>
+    <property name="user.dir" value="/media/karim/New Volume2/go/DS_Project"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="17.0.18+8-Ubuntu-124.04.1"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="ping_roundTrip" classname="com.javaftp.integration.TransferIntegrationTest" time="0.447">
+    <system-out><![CDATA[21:42:58.937 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_11704958375983756235
+21:42:58.943 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_11704958375983756235/sessions, TTL=3600s
+21:42:58.949 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:42:59.155 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42796
+21:42:59.155 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:42:59.159 [pool-2-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42796
+21:42:59.164 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=PING(0x50), session=0, seq=1, flags=0x0000, payloadLen=0}
+21:42:59.167 [pool-2-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=PING(0x50), session=0, seq=1, flags=0x0000, payloadLen=0}
+21:42:59.169 [pool-2-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=PING(0x50), session=1, seq=1, flags=0x0000, payloadLen=0}
+21:42:59.170 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=PING(0x50), session=1, seq=1, flags=0x0000, payloadLen=0}
+21:42:59.171 [main] INFO  [c.j.client.FTPClient] - PONG received — RTT 7 ms
+21:42:59.177 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.179 [pool-2-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.180 [pool-2-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.181 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.181 [pool-2-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42796
+21:42:59.182 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:42:59.183 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="upload_smallFile_sha256Matches" classname="com.javaftp.integration.TransferIntegrationTest" time="0.27">
+    <system-out><![CDATA[21:42:59.201 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_13450107825943356512
+21:42:59.202 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_13450107825943356512/sessions, TTL=3600s
+21:42:59.202 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:42:59.403 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:42:59.403 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42802
+21:42:59.405 [pool-3-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42802
+21:42:59.423 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_8760446599025237321_hello_world.txt → 'hello_world.txt' (16 bytes) compression=NONE
+21:42:59.435 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:42:59.436 [pool-3-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:42:59.455 [pool-3-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=951394d2fd320c4d34ad28c3745ea83c15acf0b3621e5d102fbff2659f3687e5, file=hello_world.txt, size=16
+21:42:59.455 [pool-3-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='hello_world.txt', size=16, compression=NONE
+21:42:59.457 [pool-3-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:42:59.458 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:42:59.460 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=16}
+21:42:59.460 [pool-3-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=16}
+21:42:59.461 [pool-3-thread-1] DEBUG [c.j.server.FileStore] - Wrote 16 bytes at offset 0 to hello_world.txt.part
+21:42:59.462 [pool-3-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 16 plain bytes (total 16/16)
+21:42:59.462 [pool-3-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.462 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.462 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 16/16 bytes
+21:42:59.463 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:42:59.463 [pool-3-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:42:59.463 [pool-3-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=c3d1cf9a1d16f7d3156229b3496494340c85443dad2f5eadced4ea478aa20431
+21:42:59.465 [pool-3-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: hello_world.txt
+21:42:59.465 [pool-3-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=951394d2fd320c4d34ad28c3745ea83c15acf0b3621e5d102fbff2659f3687e5
+21:42:59.466 [pool-3-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: hello_world.txt
+21:42:59.466 [pool-3-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:42:59.466 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:42:59.466 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'hello_world.txt' (16 bytes) SHA-256=c3d1cf9a1d16f7d3156229b3496494340c85443dad2f5eadced4ea478aa20431
+21:42:59.467 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.468 [pool-3-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.468 [pool-3-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.468 [pool-3-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42802
+21:42:59.468 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.469 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:42:59.469 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="upload_thenDownload_sha256Matches" classname="com.javaftp.integration.TransferIntegrationTest" time="0.494">
+    <system-out><![CDATA[21:42:59.472 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_6016871244868551794
+21:42:59.472 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_6016871244868551794/sessions, TTL=3600s
+21:42:59.473 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:42:59.673 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:42:59.673 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42814
+21:42:59.675 [pool-4-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42814
+21:42:59.751 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_4404362443930608008_test5mb.bin → 'test5mb.bin' (5242880 bytes) compression=NONE
+21:42:59.752 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=89}
+21:42:59.752 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=89}
+21:42:59.753 [pool-4-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=47c4e50bb682cc79ec0eec0113e65f6c1b768c71c1f6445226c7003462e6f090, file=test5mb.bin, size=5242880
+21:42:59.753 [pool-4-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='test5mb.bin', size=5242880, compression=NONE
+21:42:59.753 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:42:59.753 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:42:59.808 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x0004, payloadLen=524288}
+21:42:59.809 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=1, flags=0x0004, payloadLen=524288}
+21:42:59.809 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x0004, payloadLen=524288}
+21:42:59.810 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 0 to test5mb.bin.part
+21:42:59.811 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 524288 plain bytes (total 524288/5242880)
+21:42:59.811 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=1, flags=0x0004, payloadLen=524288}
+21:42:59.811 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=2, flags=0x0004, payloadLen=524288}
+21:42:59.812 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 524288 to test5mb.bin.part
+21:42:59.813 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=1: 524288 plain bytes (total 1048576/5242880)
+21:42:59.813 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=2, flags=0x0004, payloadLen=524288}
+21:42:59.814 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=3, flags=0x0004, payloadLen=524288}
+21:42:59.815 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 1048576 to test5mb.bin.part
+21:42:59.815 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=2: 524288 plain bytes (total 1572864/5242880)
+21:42:59.816 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=3, flags=0x0004, payloadLen=524288}
+21:42:59.817 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 1572864 to test5mb.bin.part
+21:42:59.817 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=3: 524288 plain bytes (total 2097152/5242880)
+21:42:59.817 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=3, flags=0x0000, payloadLen=0}
+21:42:59.817 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=3, flags=0x0000, payloadLen=0}
+21:42:59.818 [main] DEBUG [c.j.c.TransferManager] - ACK seq=3, sent 2097152/5242880 bytes
+21:42:59.818 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=4, flags=0x0004, payloadLen=524288}
+21:42:59.819 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=4, flags=0x0004, payloadLen=524288}
+21:42:59.820 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=5, flags=0x0004, payloadLen=524288}
+21:42:59.820 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 2097152 to test5mb.bin.part
+21:42:59.821 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=4: 524288 plain bytes (total 2621440/5242880)
+21:42:59.821 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=5, flags=0x0004, payloadLen=524288}
+21:42:59.822 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=6, flags=0x0004, payloadLen=524288}
+21:42:59.822 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 2621440 to test5mb.bin.part
+21:42:59.823 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=5: 524288 plain bytes (total 3145728/5242880)
+21:42:59.827 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=7, flags=0x0004, payloadLen=524288}
+21:42:59.827 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=6, flags=0x0004, payloadLen=524288}
+21:42:59.828 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 3145728 to test5mb.bin.part
+21:42:59.828 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=6: 524288 plain bytes (total 3670016/5242880)
+21:42:59.829 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=7, flags=0x0004, payloadLen=524288}
+21:42:59.829 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 3670016 to test5mb.bin.part
+21:42:59.830 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=7: 524288 plain bytes (total 4194304/5242880)
+21:42:59.830 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=7, flags=0x0000, payloadLen=0}
+21:42:59.830 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=7, flags=0x0000, payloadLen=0}
+21:42:59.830 [main] DEBUG [c.j.c.TransferManager] - ACK seq=7, sent 4194304/5242880 bytes
+21:42:59.831 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=8, flags=0x0004, payloadLen=524288}
+21:42:59.831 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=8, flags=0x0004, payloadLen=524288}
+21:42:59.831 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=9, flags=0x000C, payloadLen=524288}
+21:42:59.832 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 4194304 to test5mb.bin.part
+21:42:59.832 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=8: 524288 plain bytes (total 4718592/5242880)
+21:42:59.833 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=9, flags=0x000C, payloadLen=524288}
+21:42:59.833 [pool-4-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 4718592 to test5mb.bin.part
+21:42:59.834 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=9: 524288 plain bytes (total 5242880/5242880)
+21:42:59.834 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=9, flags=0x0000, payloadLen=0}
+21:42:59.834 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=9, flags=0x0000, payloadLen=0}
+21:42:59.834 [main] DEBUG [c.j.c.TransferManager] - ACK seq=9, sent 5242880/5242880 bytes
+21:42:59.835 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:42:59.835 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:42:59.835 [pool-4-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=ba0c6921a1cfcbbc79de31f15a30d7e6a1f86790997ca88a64899eb22dbe1c27
+21:42:59.858 [pool-4-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: test5mb.bin
+21:42:59.858 [pool-4-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=47c4e50bb682cc79ec0eec0113e65f6c1b768c71c1f6445226c7003462e6f090
+21:42:59.858 [pool-4-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: test5mb.bin
+21:42:59.858 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:42:59.859 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:42:59.859 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'test5mb.bin' (5242880 bytes) SHA-256=ba0c6921a1cfcbbc79de31f15a30d7e6a1f86790997ca88a64899eb22dbe1c27
+21:42:59.859 [main] INFO  [c.j.c.TransferManager] - Download starting: 'test5mb.bin' → /tmp/jftp_test_dl_8880630334491983061/test5mb_dl.bin
+21:42:59.859 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:42:59.859 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:42:59.859 [pool-4-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='test5mb.bin'
+21:42:59.884 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=77}
+21:42:59.885 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=77}
+21:42:59.885 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=5242880, SHA-256=ba0c6921a1cfcbbc79de31f15a30d7e6a1f86790997ca88a64899eb22dbe1c27, compression=NONE
+21:42:59.885 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x0004, payloadLen=524288}
+21:42:59.886 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x0004, payloadLen=524288}
+21:42:59.886 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=1, flags=0x0004, payloadLen=524288}
+21:42:59.888 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 524288 wire bytes → 524288 plain bytes
+21:42:59.889 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=1, flags=0x0004, payloadLen=524288}
+21:42:59.889 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=2, flags=0x0004, payloadLen=524288}
+21:42:59.891 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=1: 524288 wire bytes → 524288 plain bytes
+21:42:59.892 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=2, flags=0x0004, payloadLen=524288}
+21:42:59.892 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=3, flags=0x0004, payloadLen=524288}
+21:42:59.894 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=2: 524288 wire bytes → 524288 plain bytes
+21:42:59.895 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=3, flags=0x0004, payloadLen=524288}
+21:42:59.895 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=4, flags=0x0004, payloadLen=524288}
+21:42:59.897 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=3: 524288 wire bytes → 524288 plain bytes
+21:42:59.898 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=5, flags=0x0004, payloadLen=524288}
+21:42:59.898 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=4, flags=0x0004, payloadLen=524288}
+21:42:59.901 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=4: 524288 wire bytes → 524288 plain bytes
+21:42:59.901 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=5, flags=0x0004, payloadLen=524288}
+21:42:59.901 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=6, flags=0x0004, payloadLen=524288}
+21:42:59.904 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=5: 524288 wire bytes → 524288 plain bytes
+21:42:59.904 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=6, flags=0x0004, payloadLen=524288}
+21:42:59.904 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=7, flags=0x0004, payloadLen=524288}
+21:42:59.906 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=6: 524288 wire bytes → 524288 plain bytes
+21:42:59.907 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=7, flags=0x0004, payloadLen=524288}
+21:42:59.907 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=8, flags=0x0004, payloadLen=524288}
+21:42:59.909 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=7: 524288 wire bytes → 524288 plain bytes
+21:42:59.910 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=8, flags=0x0004, payloadLen=524288}
+21:42:59.910 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=9, flags=0x000C, payloadLen=524288}
+21:42:59.913 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=8: 524288 wire bytes → 524288 plain bytes
+21:42:59.913 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.913 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=9, flags=0x000C, payloadLen=524288}
+21:42:59.913 [pool-4-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: test5mb.bin
+21:42:59.916 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=9: 524288 wire bytes → 524288 plain bytes
+21:42:59.916 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.916 [main] INFO  [c.j.c.TransferManager] - Download complete: 'test5mb.bin' (5242880 bytes) SHA-256 verified
+21:42:59.963 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.963 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.963 [pool-4-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.964 [pool-4-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42814
+21:42:59.964 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:42:59.964 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:42:59.964 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="upload_variousSizes_integrityOk(int)[1]" classname="com.javaftp.integration.TransferIntegrationTest" time="0.258">
+    <system-out><![CDATA[21:42:59.988 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_3351313434620836572
+21:42:59.989 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_3351313434620836572/sessions, TTL=3600s
+21:42:59.989 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:43:00.190 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:43:00.190 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42824
+21:43:00.191 [pool-5-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42824
+21:43:00.228 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_9668061546435014045_size_1.bin → 'size_1.bin' (1 bytes) compression=NONE
+21:43:00.228 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=82}
+21:43:00.229 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=82}
+21:43:00.230 [pool-5-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=a0b482ae009302b779004a482ca36ca573cdb04e67354d8ea8bdfc0ea6ca3f31, file=size_1.bin, size=1
+21:43:00.230 [pool-5-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='size_1.bin', size=1, compression=NONE
+21:43:00.230 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:00.231 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:00.232 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=1}
+21:43:00.232 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=1}
+21:43:00.232 [pool-5-thread-1] DEBUG [c.j.server.FileStore] - Wrote 1 bytes at offset 0 to size_1.bin.part
+21:43:00.233 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 1 plain bytes (total 1/1)
+21:43:00.233 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.234 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.234 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 1/1 bytes
+21:43:00.234 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:00.234 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:00.234 [pool-5-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d
+21:43:00.235 [pool-5-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: size_1.bin
+21:43:00.236 [pool-5-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=a0b482ae009302b779004a482ca36ca573cdb04e67354d8ea8bdfc0ea6ca3f31
+21:43:00.236 [pool-5-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: size_1.bin
+21:43:00.236 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:00.237 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:00.237 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'size_1.bin' (1 bytes) SHA-256=ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d
+21:43:00.237 [main] INFO  [c.j.c.TransferManager] - Download starting: 'size_1.bin' → /tmp/jftp_test_dl_7234606146553745081/dl_1.bin
+21:43:00.237 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=10}
+21:43:00.237 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=10}
+21:43:00.237 [pool-5-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='size_1.bin'
+21:43:00.238 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=71}
+21:43:00.238 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=71}
+21:43:00.238 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=1, SHA-256=ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d, compression=NONE
+21:43:00.239 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=1}
+21:43:00.239 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.239 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=1}
+21:43:00.239 [pool-5-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: size_1.bin
+21:43:00.239 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 1 wire bytes → 1 plain bytes
+21:43:00.239 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.240 [main] INFO  [c.j.c.TransferManager] - Download complete: 'size_1.bin' (1 bytes) SHA-256 verified
+21:43:00.242 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.242 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.243 [pool-5-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.243 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.243 [pool-5-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42824
+21:43:00.243 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:43:00.243 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="upload_variousSizes_integrityOk(int)[2]" classname="com.javaftp.integration.TransferIntegrationTest" time="0.243">
+    <system-out><![CDATA[21:43:00.249 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_9658441715026058044
+21:43:00.249 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_9658441715026058044/sessions, TTL=3600s
+21:43:00.250 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:43:00.451 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42830
+21:43:00.451 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:43:00.452 [pool-6-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42830
+21:43:00.456 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_844697949051023533_size_512.bin → 'size_512.bin' (512 bytes) compression=NONE
+21:43:00.457 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=86}
+21:43:00.458 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=86}
+21:43:00.459 [pool-6-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=099a95cade6bcb1755884c13b6481da38499d52675209216ea93d1a1aa17b745, file=size_512.bin, size=512
+21:43:00.460 [pool-6-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='size_512.bin', size=512, compression=NONE
+21:43:00.460 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:00.461 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:00.463 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=512}
+21:43:00.464 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=512}
+21:43:00.465 [pool-6-thread-1] DEBUG [c.j.server.FileStore] - Wrote 512 bytes at offset 0 to size_512.bin.part
+21:43:00.466 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 512 plain bytes (total 512/512)
+21:43:00.466 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.467 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.467 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 512/512 bytes
+21:43:00.468 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:00.468 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:00.469 [pool-6-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=e57bee90ffadb216573a5f040ea6330ac46583f407e1b05f8ad8e637d60887a6
+21:43:00.471 [pool-6-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: size_512.bin
+21:43:00.472 [pool-6-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=099a95cade6bcb1755884c13b6481da38499d52675209216ea93d1a1aa17b745
+21:43:00.473 [pool-6-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: size_512.bin
+21:43:00.473 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:00.474 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:00.474 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'size_512.bin' (512 bytes) SHA-256=e57bee90ffadb216573a5f040ea6330ac46583f407e1b05f8ad8e637d60887a6
+21:43:00.474 [main] INFO  [c.j.c.TransferManager] - Download starting: 'size_512.bin' → /tmp/jftp_test_dl_12015295399873338182/dl_512.bin
+21:43:00.475 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=12}
+21:43:00.475 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=12}
+21:43:00.476 [pool-6-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='size_512.bin'
+21:43:00.479 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=73}
+21:43:00.480 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=73}
+21:43:00.480 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=512, SHA-256=e57bee90ffadb216573a5f040ea6330ac46583f407e1b05f8ad8e637d60887a6, compression=NONE
+21:43:00.482 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=512}
+21:43:00.483 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=512}
+21:43:00.483 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.483 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 512 wire bytes → 512 plain bytes
+21:43:00.483 [pool-6-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: size_512.bin
+21:43:00.484 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.485 [main] INFO  [c.j.c.TransferManager] - Download complete: 'size_512.bin' (512 bytes) SHA-256 verified
+21:43:00.486 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.486 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.487 [pool-6-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.487 [pool-6-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42830
+21:43:00.487 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.488 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:43:00.489 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="upload_variousSizes_integrityOk(int)[3]" classname="com.javaftp.integration.TransferIntegrationTest" time="0.234">
+    <system-out><![CDATA[21:43:00.495 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_13262466019049515683
+21:43:00.496 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_13262466019049515683/sessions, TTL=3600s
+21:43:00.496 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:43:00.697 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42834
+21:43:00.697 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:43:00.698 [pool-7-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42834
+21:43:00.700 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_5469389622916302394_size_1024.bin → 'size_1024.bin' (1024 bytes) compression=NONE
+21:43:00.700 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:00.701 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:00.703 [pool-7-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=3d6c1a49b3c3c6bc1a6a4b1034740fce4cd92c01ec018ff0cfb832b23bf54ff5, file=size_1024.bin, size=1024
+21:43:00.703 [pool-7-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='size_1024.bin', size=1024, compression=NONE
+21:43:00.703 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:00.704 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:00.706 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=1024}
+21:43:00.706 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=1024}
+21:43:00.707 [pool-7-thread-1] DEBUG [c.j.server.FileStore] - Wrote 1024 bytes at offset 0 to size_1024.bin.part
+21:43:00.709 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 1024 plain bytes (total 1024/1024)
+21:43:00.709 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.709 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.710 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 1024/1024 bytes
+21:43:00.710 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:00.710 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:00.711 [pool-7-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=049ccfc51a5463a90b0fadc3d370b926cc03ab35fb5fee686dcb0746c3169fc4
+21:43:00.712 [pool-7-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: size_1024.bin
+21:43:00.713 [pool-7-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=3d6c1a49b3c3c6bc1a6a4b1034740fce4cd92c01ec018ff0cfb832b23bf54ff5
+21:43:00.713 [pool-7-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: size_1024.bin
+21:43:00.713 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:00.714 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:00.714 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'size_1024.bin' (1024 bytes) SHA-256=049ccfc51a5463a90b0fadc3d370b926cc03ab35fb5fee686dcb0746c3169fc4
+21:43:00.714 [main] INFO  [c.j.c.TransferManager] - Download starting: 'size_1024.bin' → /tmp/jftp_test_dl_11516844294667498850/dl_1024.bin
+21:43:00.715 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=13}
+21:43:00.715 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=13}
+21:43:00.716 [pool-7-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='size_1024.bin'
+21:43:00.717 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=74}
+21:43:00.718 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=74}
+21:43:00.718 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=1024, SHA-256=049ccfc51a5463a90b0fadc3d370b926cc03ab35fb5fee686dcb0746c3169fc4, compression=NONE
+21:43:00.719 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=1024}
+21:43:00.720 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.720 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=1024}
+21:43:00.720 [pool-7-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: size_1024.bin
+21:43:00.720 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 1024 wire bytes → 1024 plain bytes
+21:43:00.721 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.721 [main] INFO  [c.j.c.TransferManager] - Download complete: 'size_1024.bin' (1024 bytes) SHA-256 verified
+21:43:00.722 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.723 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.723 [pool-7-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.724 [pool-7-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42834
+21:43:00.724 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.724 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:43:00.725 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="upload_variousSizes_integrityOk(int)[4]" classname="com.javaftp.integration.TransferIntegrationTest" time="0.223">
+    <system-out><![CDATA[21:43:00.733 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_13503772745134311195
+21:43:00.735 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_13503772745134311195/sessions, TTL=3600s
+21:43:00.736 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:43:00.936 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42838
+21:43:00.936 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:43:00.937 [pool-8-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42838
+21:43:00.938 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_2112918888768007070_size_65536.bin → 'size_65536.bin' (65536 bytes) compression=NONE
+21:43:00.938 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=90}
+21:43:00.938 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=90}
+21:43:00.939 [pool-8-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=aec1399f05291931e4059308a9fa507e2964fc77876a0e7ab3c1d94320578fa9, file=size_65536.bin, size=65536
+21:43:00.939 [pool-8-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='size_65536.bin', size=65536, compression=NONE
+21:43:00.939 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:00.939 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:00.940 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=65536}
+21:43:00.940 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=65536}
+21:43:00.941 [pool-8-thread-1] DEBUG [c.j.server.FileStore] - Wrote 65536 bytes at offset 0 to size_65536.bin.part
+21:43:00.941 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 65536 plain bytes (total 65536/65536)
+21:43:00.941 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.941 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.942 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 65536/65536 bytes
+21:43:00.942 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:00.942 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:00.942 [pool-8-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=2dd61bdaa606b7625696eaeac6caba36900994d4fd16f9181c74811a9f1ff008
+21:43:00.943 [pool-8-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: size_65536.bin
+21:43:00.947 [pool-8-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=aec1399f05291931e4059308a9fa507e2964fc77876a0e7ab3c1d94320578fa9
+21:43:00.947 [pool-8-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: size_65536.bin
+21:43:00.947 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:00.947 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:00.947 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'size_65536.bin' (65536 bytes) SHA-256=2dd61bdaa606b7625696eaeac6caba36900994d4fd16f9181c74811a9f1ff008
+21:43:00.947 [main] INFO  [c.j.c.TransferManager] - Download starting: 'size_65536.bin' → /tmp/jftp_test_dl_8507487559196836291/dl_65536.bin
+21:43:00.947 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=14}
+21:43:00.947 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=14}
+21:43:00.948 [pool-8-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='size_65536.bin'
+21:43:00.949 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=75}
+21:43:00.949 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=75}
+21:43:00.949 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=65536, SHA-256=2dd61bdaa606b7625696eaeac6caba36900994d4fd16f9181c74811a9f1ff008, compression=NONE
+21:43:00.949 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=65536}
+21:43:00.949 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.949 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=65536}
+21:43:00.950 [pool-8-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: size_65536.bin
+21:43:00.950 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 65536 wire bytes → 65536 plain bytes
+21:43:00.950 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.950 [main] INFO  [c.j.c.TransferManager] - Download complete: 'size_65536.bin' (65536 bytes) SHA-256 verified
+21:43:00.952 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.952 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.952 [pool-8-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.953 [pool-8-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42838
+21:43:00.953 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:00.953 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:43:00.953 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="upload_variousSizes_integrityOk(int)[5]" classname="com.javaftp.integration.TransferIntegrationTest" time="0.262">
+    <system-out><![CDATA[21:43:00.956 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_17901250844711900984
+21:43:00.957 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_17901250844711900984/sessions, TTL=3600s
+21:43:00.957 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:43:01.158 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42846
+21:43:01.158 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:43:01.159 [pool-9-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42846
+21:43:01.176 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_3235707499437947672_size_524288.bin → 'size_524288.bin' (524288 bytes) compression=NONE
+21:43:01.176 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=92}
+21:43:01.177 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=92}
+21:43:01.179 [pool-9-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=d5f38f24e525321f3146cc655389a332a0c1dea8aecccc0254bce9754f273657, file=size_524288.bin, size=524288
+21:43:01.179 [pool-9-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='size_524288.bin', size=524288, compression=NONE
+21:43:01.180 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:01.180 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:01.191 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=524288}
+21:43:01.193 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=524288}
+21:43:01.196 [pool-9-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 0 to size_524288.bin.part
+21:43:01.197 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 524288 plain bytes (total 524288/524288)
+21:43:01.197 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.197 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.197 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 524288/524288 bytes
+21:43:01.197 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:01.198 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:01.198 [pool-9-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=3dbbee7283781e3297275f07a07a689d6f1dcdad93ce3238a87c1c769fd4a2da
+21:43:01.204 [pool-9-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: size_524288.bin
+21:43:01.204 [pool-9-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=d5f38f24e525321f3146cc655389a332a0c1dea8aecccc0254bce9754f273657
+21:43:01.204 [pool-9-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: size_524288.bin
+21:43:01.204 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:01.204 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:01.205 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'size_524288.bin' (524288 bytes) SHA-256=3dbbee7283781e3297275f07a07a689d6f1dcdad93ce3238a87c1c769fd4a2da
+21:43:01.205 [main] INFO  [c.j.c.TransferManager] - Download starting: 'size_524288.bin' → /tmp/jftp_test_dl_18278290680943167606/dl_524288.bin
+21:43:01.205 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=15}
+21:43:01.205 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=15}
+21:43:01.205 [pool-9-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='size_524288.bin'
+21:43:01.208 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:01.208 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:01.208 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=524288, SHA-256=3dbbee7283781e3297275f07a07a689d6f1dcdad93ce3238a87c1c769fd4a2da, compression=NONE
+21:43:01.208 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=524288}
+21:43:01.209 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.209 [pool-9-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: size_524288.bin
+21:43:01.209 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=524288}
+21:43:01.212 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 524288 wire bytes → 524288 plain bytes
+21:43:01.212 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.212 [main] INFO  [c.j.c.TransferManager] - Download complete: 'size_524288.bin' (524288 bytes) SHA-256 verified
+21:43:01.216 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.216 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.216 [pool-9-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.216 [pool-9-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42846
+21:43:01.216 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.216 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:43:01.216 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="upload_variousSizes_integrityOk(int)[6]" classname="com.javaftp.integration.TransferIntegrationTest" time="0.269">
+    <system-out><![CDATA[21:43:01.220 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_2700928878673368796
+21:43:01.220 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_2700928878673368796/sessions, TTL=3600s
+21:43:01.221 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:43:01.422 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:43:01.422 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42856
+21:43:01.423 [pool-10-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42856
+21:43:01.440 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_9423916092986922304_size_1048576.bin → 'size_1048576.bin' (1048576 bytes) compression=NONE
+21:43:01.440 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=94}
+21:43:01.441 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=94}
+21:43:01.443 [pool-10-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=1ae1b720f7a042b5d2a225370c46fb9c0dd86ac5f1109ac02a61582b235756e5, file=size_1048576.bin, size=1048576
+21:43:01.443 [pool-10-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='size_1048576.bin', size=1048576, compression=NONE
+21:43:01.443 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:01.444 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:01.458 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x0004, payloadLen=524288}
+21:43:01.460 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x0004, payloadLen=524288}
+21:43:01.460 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=1, flags=0x000C, payloadLen=524288}
+21:43:01.461 [pool-10-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 0 to size_1048576.bin.part
+21:43:01.462 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 524288 plain bytes (total 524288/1048576)
+21:43:01.463 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=1, flags=0x000C, payloadLen=524288}
+21:43:01.464 [pool-10-thread-1] DEBUG [c.j.server.FileStore] - Wrote 524288 bytes at offset 524288 to size_1048576.bin.part
+21:43:01.464 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=1: 524288 plain bytes (total 1048576/1048576)
+21:43:01.465 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=1, flags=0x0000, payloadLen=0}
+21:43:01.465 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=1, flags=0x0000, payloadLen=0}
+21:43:01.465 [main] DEBUG [c.j.c.TransferManager] - ACK seq=1, sent 1048576/1048576 bytes
+21:43:01.465 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:01.465 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:01.465 [pool-10-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=9801e7b408aa3773083c79003de4e99e38c0bdbe7796b02b4d97a8be8cb3c131
+21:43:01.470 [pool-10-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: size_1048576.bin
+21:43:01.470 [pool-10-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=1ae1b720f7a042b5d2a225370c46fb9c0dd86ac5f1109ac02a61582b235756e5
+21:43:01.470 [pool-10-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: size_1048576.bin
+21:43:01.470 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:01.471 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:01.471 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'size_1048576.bin' (1048576 bytes) SHA-256=9801e7b408aa3773083c79003de4e99e38c0bdbe7796b02b4d97a8be8cb3c131
+21:43:01.471 [main] INFO  [c.j.c.TransferManager] - Download starting: 'size_1048576.bin' → /tmp/jftp_test_dl_17028330179012445661/dl_1048576.bin
+21:43:01.471 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=16}
+21:43:01.471 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=16}
+21:43:01.471 [pool-10-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='size_1048576.bin'
+21:43:01.476 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=77}
+21:43:01.476 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=77}
+21:43:01.476 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=1048576, SHA-256=9801e7b408aa3773083c79003de4e99e38c0bdbe7796b02b4d97a8be8cb3c131, compression=NONE
+21:43:01.477 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x0004, payloadLen=524288}
+21:43:01.478 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x0004, payloadLen=524288}
+21:43:01.478 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=1, flags=0x000C, payloadLen=524288}
+21:43:01.480 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 524288 wire bytes → 524288 plain bytes
+21:43:01.481 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.481 [pool-10-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: size_1048576.bin
+21:43:01.481 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=1, flags=0x000C, payloadLen=524288}
+21:43:01.484 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=1: 524288 wire bytes → 524288 plain bytes
+21:43:01.484 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.484 [main] INFO  [c.j.c.TransferManager] - Download complete: 'size_1048576.bin' (1048576 bytes) SHA-256 verified
+21:43:01.486 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.486 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.486 [pool-10-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.486 [pool-10-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42856
+21:43:01.486 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.486 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:43:01.487 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="list_returnsUploadedFiles" classname="com.javaftp.integration.TransferIntegrationTest" time="0.227">
+    <system-out><![CDATA[21:43:01.490 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_4896069735147110435
+21:43:01.490 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_4896069735147110435/sessions, TTL=3600s
+21:43:01.491 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:43:01.692 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:43:01.692 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42872
+21:43:01.693 [pool-11-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42872
+21:43:01.694 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_9788013372986466069_listed.txt → 'listed.txt' (1024 bytes) compression=NONE
+21:43:01.694 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=85}
+21:43:01.694 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=85}
+21:43:01.696 [pool-11-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=e244b605173abfad24d9a90f94292e0fe2baacec1e9cbc2893e55cdd27bd625e, file=listed.txt, size=1024
+21:43:01.696 [pool-11-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='listed.txt', size=1024, compression=NONE
+21:43:01.696 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:01.697 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:01.699 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=1024}
+21:43:01.699 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=1024}
+21:43:01.700 [pool-11-thread-1] DEBUG [c.j.server.FileStore] - Wrote 1024 bytes at offset 0 to listed.txt.part
+21:43:01.701 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 1024 plain bytes (total 1024/1024)
+21:43:01.701 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.702 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.702 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 1024/1024 bytes
+21:43:01.702 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:01.703 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:01.703 [pool-11-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=049ccfc51a5463a90b0fadc3d370b926cc03ab35fb5fee686dcb0746c3169fc4
+21:43:01.704 [pool-11-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: listed.txt
+21:43:01.705 [pool-11-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=e244b605173abfad24d9a90f94292e0fe2baacec1e9cbc2893e55cdd27bd625e
+21:43:01.705 [pool-11-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: listed.txt
+21:43:01.705 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:01.705 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:01.706 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'listed.txt' (1024 bytes) SHA-256=049ccfc51a5463a90b0fadc3d370b926cc03ab35fb5fee686dcb0746c3169fc4
+21:43:01.706 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=LIST(0x03), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.706 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=LIST(0x03), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.710 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=41}
+21:43:01.711 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=41}
+21:43:01.712 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.712 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.713 [pool-11-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.713 [pool-11-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42872
+21:43:01.713 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.714 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:43:01.714 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="download_nonExistentFile_throwsIOException" classname="com.javaftp.integration.TransferIntegrationTest" time="0.214">
+    <system-out><![CDATA[21:43:01.719 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_4160353251398165263
+21:43:01.720 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_4160353251398165263/sessions, TTL=3600s
+21:43:01.721 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:43:01.922 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:43:01.922 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42888
+21:43:01.923 [pool-12-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42888
+21:43:01.925 [main] INFO  [c.j.c.TransferManager] - Download starting: 'no_such_file.bin' → /tmp/jftp_test_dl_9313496563446196780/out.bin
+21:43:01.926 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=16}
+21:43:01.926 [pool-12-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=16}
+21:43:01.926 [pool-12-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='no_such_file.bin'
+21:43:01.927 [pool-12-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=NACK(0x41), session=1, seq=0, flags=0x0000, payloadLen=1}
+21:43:01.927 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=NACK(0x41), session=1, seq=0, flags=0x0000, payloadLen=1}
+21:43:01.928 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.928 [pool-12-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.929 [pool-12-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.929 [pool-12-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42888
+21:43:01.929 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:01.930 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:43:01.930 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+  <testcase name="upload_multipleFiles_allIntact" classname="com.javaftp.integration.TransferIntegrationTest" time="0.324">
+    <system-out><![CDATA[21:43:01.936 [main] INFO  [c.j.server.FileStore] - FileStore initialized at: /tmp/jftp_test_storage_6107443967257553748
+21:43:01.937 [main] INFO  [c.j.s.SessionManager] - SessionManager started — sessionDir=/tmp/jftp_test_storage_6107443967257553748/sessions, TTL=3600s
+21:43:01.938 [test-server] INFO  [c.j.server.FTPServer] - JavaFTP Server listening on port 19090
+21:43:02.139 [main] INFO  [c.j.client.FTPClient] - Connected to localhost:19090
+21:43:02.139 [test-server] INFO  [c.j.server.FTPServer] - Accepted connection from /127.0.0.1:42902
+21:43:02.140 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 started: /127.0.0.1:42902
+21:43:02.145 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_4302648877882737632_multi_0.bin → 'multi_0.bin' (204800 bytes) compression=NONE
+21:43:02.145 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.146 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.147 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=b374371fea294dfd6343a00d4e1a655aea422386ce7716d248095c50039d1397, file=multi_0.bin, size=204800
+21:43:02.148 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='multi_0.bin', size=204800, compression=NONE
+21:43:02.148 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.148 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.154 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.155 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.157 [pool-13-thread-1] DEBUG [c.j.server.FileStore] - Wrote 204800 bytes at offset 0 to multi_0.bin.part
+21:43:02.158 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 204800 plain bytes (total 204800/204800)
+21:43:02.159 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.159 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.159 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 204800/204800 bytes
+21:43:02.159 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.160 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.160 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.164 [pool-13-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: multi_0.bin
+21:43:02.165 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=b374371fea294dfd6343a00d4e1a655aea422386ce7716d248095c50039d1397
+21:43:02.165 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: multi_0.bin
+21:43:02.165 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.165 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.166 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'multi_0.bin' (204800 bytes) SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.170 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_396764027887195079_multi_1.bin → 'multi_1.bin' (204800 bytes) compression=NONE
+21:43:02.170 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.171 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.172 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=53b6bdfe40932dab088cc7168a98b86cfd8574e1e62cf7ae5bde7d5793d27241, file=multi_1.bin, size=204800
+21:43:02.172 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='multi_1.bin', size=204800, compression=NONE
+21:43:02.172 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.173 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.178 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.179 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.181 [pool-13-thread-1] DEBUG [c.j.server.FileStore] - Wrote 204800 bytes at offset 0 to multi_1.bin.part
+21:43:02.181 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 204800 plain bytes (total 204800/204800)
+21:43:02.182 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.182 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.182 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 204800/204800 bytes
+21:43:02.182 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.183 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.183 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.187 [pool-13-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: multi_1.bin
+21:43:02.188 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=53b6bdfe40932dab088cc7168a98b86cfd8574e1e62cf7ae5bde7d5793d27241
+21:43:02.188 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: multi_1.bin
+21:43:02.188 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.188 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.189 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'multi_1.bin' (204800 bytes) SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.193 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_6977954823143478416_multi_2.bin → 'multi_2.bin' (204800 bytes) compression=NONE
+21:43:02.194 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.194 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.195 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=8275936074291bd09519b709952db7f00cb41578cb7cddc85a465a83b23e00b9, file=multi_2.bin, size=204800
+21:43:02.196 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='multi_2.bin', size=204800, compression=NONE
+21:43:02.196 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.196 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.201 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.202 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.204 [pool-13-thread-1] DEBUG [c.j.server.FileStore] - Wrote 204800 bytes at offset 0 to multi_2.bin.part
+21:43:02.206 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 204800 plain bytes (total 204800/204800)
+21:43:02.206 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.207 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.207 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 204800/204800 bytes
+21:43:02.207 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.208 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.208 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.211 [pool-13-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: multi_2.bin
+21:43:02.212 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=8275936074291bd09519b709952db7f00cb41578cb7cddc85a465a83b23e00b9
+21:43:02.212 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: multi_2.bin
+21:43:02.212 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.212 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.212 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'multi_2.bin' (204800 bytes) SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.213 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_16539547927900589358_multi_3.bin → 'multi_3.bin' (204800 bytes) compression=NONE
+21:43:02.214 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.214 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.214 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=0dcdd9eabc43941d5a3ae544336cd5c45c18f9ab8977b94fbf4dbc099383d033, file=multi_3.bin, size=204800
+21:43:02.214 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='multi_3.bin', size=204800, compression=NONE
+21:43:02.214 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.214 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.216 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.217 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.217 [pool-13-thread-1] DEBUG [c.j.server.FileStore] - Wrote 204800 bytes at offset 0 to multi_3.bin.part
+21:43:02.217 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 204800 plain bytes (total 204800/204800)
+21:43:02.218 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.218 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.218 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 204800/204800 bytes
+21:43:02.218 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.218 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.218 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.219 [pool-13-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: multi_3.bin
+21:43:02.219 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=0dcdd9eabc43941d5a3ae544336cd5c45c18f9ab8977b94fbf4dbc099383d033
+21:43:02.219 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: multi_3.bin
+21:43:02.219 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.220 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.220 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'multi_3.bin' (204800 bytes) SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.221 [main] INFO  [c.j.c.TransferManager] - Upload starting: /tmp/jftp_5767674892076440453_multi_4.bin → 'multi_4.bin' (204800 bytes) compression=NONE
+21:43:02.221 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.221 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_INIT(0x10), session=0, seq=0, flags=0x0000, payloadLen=88}
+21:43:02.222 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Upload session created: id=1, token=9481cc876b23dc63969eee0a134e2b5893e69eed3286376f87e5ce6ecaef5911, file=multi_4.bin, size=204800
+21:43:02.222 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_INIT: file='multi_4.bin', size=204800, compression=NONE
+21:43:02.222 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.222 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=66}
+21:43:02.224 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.224 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_CHUNK(0x11), session=0, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.225 [pool-13-thread-1] DEBUG [c.j.server.FileStore] - Wrote 204800 bytes at offset 0 to multi_4.bin.part
+21:43:02.225 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - Session 1 chunk seq=0: 204800 plain bytes (total 204800/204800)
+21:43:02.225 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.225 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.225 [main] DEBUG [c.j.c.TransferManager] - ACK seq=0, sent 204800/204800 bytes
+21:43:02.225 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.226 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=UPLOAD_DONE(0x12), session=0, seq=0, flags=0x0000, payloadLen=64}
+21:43:02.226 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 UPLOAD_DONE: expected SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.227 [pool-13-thread-1] INFO  [c.j.server.FileStore] - Upload finalized: multi_4.bin
+21:43:02.227 [pool-13-thread-1] DEBUG [c.j.s.SessionManager] - Session completed and removed: token=9481cc876b23dc63969eee0a134e2b5893e69eed3286376f87e5ce6ecaef5911
+21:43:02.227 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 upload verified OK: multi_4.bin
+21:43:02.227 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.227 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=2}
+21:43:02.227 [main] INFO  [c.j.c.TransferManager] - Upload complete: 'multi_4.bin' (204800 bytes) SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9
+21:43:02.228 [main] INFO  [c.j.c.TransferManager] - Download starting: 'multi_0.bin' → /tmp/jftp_test_dl_11515089858136813409/multi_dl_0.bin
+21:43:02.228 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.228 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.228 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='multi_0.bin'
+21:43:02.229 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.229 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.230 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=204800, SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9, compression=NONE
+21:43:02.230 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.230 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.230 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: multi_0.bin
+21:43:02.230 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.232 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 204800 wire bytes → 204800 plain bytes
+21:43:02.233 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.233 [main] INFO  [c.j.c.TransferManager] - Download complete: 'multi_0.bin' (204800 bytes) SHA-256 verified
+21:43:02.233 [main] INFO  [c.j.c.TransferManager] - Download starting: 'multi_1.bin' → /tmp/jftp_test_dl_11515089858136813409/multi_dl_1.bin
+21:43:02.234 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.234 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.234 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='multi_1.bin'
+21:43:02.235 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.235 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.235 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=204800, SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9, compression=NONE
+21:43:02.236 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.236 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.236 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: multi_1.bin
+21:43:02.236 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.238 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 204800 wire bytes → 204800 plain bytes
+21:43:02.238 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.239 [main] INFO  [c.j.c.TransferManager] - Download complete: 'multi_1.bin' (204800 bytes) SHA-256 verified
+21:43:02.239 [main] INFO  [c.j.c.TransferManager] - Download starting: 'multi_2.bin' → /tmp/jftp_test_dl_11515089858136813409/multi_dl_2.bin
+21:43:02.239 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.240 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.240 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='multi_2.bin'
+21:43:02.241 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.241 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.241 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=204800, SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9, compression=NONE
+21:43:02.242 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.242 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.242 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: multi_2.bin
+21:43:02.242 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.244 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 204800 wire bytes → 204800 plain bytes
+21:43:02.244 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.244 [main] INFO  [c.j.c.TransferManager] - Download complete: 'multi_2.bin' (204800 bytes) SHA-256 verified
+21:43:02.245 [main] INFO  [c.j.c.TransferManager] - Download starting: 'multi_3.bin' → /tmp/jftp_test_dl_11515089858136813409/multi_dl_3.bin
+21:43:02.245 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.245 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.245 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='multi_3.bin'
+21:43:02.247 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.247 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.247 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=204800, SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9, compression=NONE
+21:43:02.247 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.248 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.248 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: multi_3.bin
+21:43:02.248 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.249 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 204800 wire bytes → 204800 plain bytes
+21:43:02.249 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.249 [main] INFO  [c.j.c.TransferManager] - Download complete: 'multi_3.bin' (204800 bytes) SHA-256 verified
+21:43:02.250 [main] INFO  [c.j.c.TransferManager] - Download starting: 'multi_4.bin' → /tmp/jftp_test_dl_11515089858136813409/multi_dl_4.bin
+21:43:02.250 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.250 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DOWNLOAD_INIT(0x20), session=0, seq=0, flags=0x0000, payloadLen=11}
+21:43:02.250 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 DOWNLOAD_INIT: file='multi_4.bin'
+21:43:02.251 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.251 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=76}
+21:43:02.251 [main] INFO  [c.j.c.TransferManager] - Download metadata: size=204800, SHA-256=fd55b159fc300ae9e8fc27ec27af795ee21679508895defae723307030faf5f9, compression=NONE
+21:43:02.252 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.252 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.252 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 download complete: multi_4.bin
+21:43:02.252 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_CHUNK(0x21), session=1, seq=0, flags=0x000C, payloadLen=204800}
+21:43:02.254 [main] DEBUG [c.j.c.TransferManager] - Chunk seq=0: 204800 wire bytes → 204800 plain bytes
+21:43:02.254 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=DOWNLOAD_DONE(0x22), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.255 [main] INFO  [c.j.c.TransferManager] - Download complete: 'multi_4.bin' (204800 bytes) SHA-256 verified
+21:43:02.255 [main] DEBUG [c.j.client.FTPClient] - [OUT] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.256 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [IN] Frame{cmd=DISCONNECT(0xFF), session=0, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.256 [pool-13-thread-1] DEBUG [c.j.s.ClientHandler] - [OUT] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.256 [pool-13-thread-1] INFO  [c.j.s.ClientHandler] - Session 1 ended: /127.0.0.1:42902
+21:43:02.256 [main] DEBUG [c.j.client.FTPClient] - [IN] Frame{cmd=ACK(0x40), session=1, seq=0, flags=0x0000, payloadLen=0}
+21:43:02.256 [main] INFO  [c.j.client.FTPClient] - Disconnected from localhost:19090
+21:43:02.256 [main] INFO  [c.j.server.FTPServer] - JavaFTP Server stopped.
+]]></system-out>
+  </testcase>
+</testsuite>
